@@ -41,6 +41,11 @@ jobs:
         install_group libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev || true
         install_group libgtk-3-dev libxdo-dev || true
         install_group libasound2-dev libssl-dev || true
+    - name: List gstreamer .pc files
+      run: |
+        pkg-config --list-all 2>/dev/null | grep -i gstreamer | head -20 || true
+        echo "--- /usr/lib/x86_64-linux-gnu/pkgconfig ---"
+        ls /usr/lib/x86_64-linux-gnu/pkgconfig 2>/dev/null | grep -i gstreamer | head -20 || true
     - name: Build
       # pkg-config's default search path on the Ubuntu runner does not always
       # include the multiarch directory the -dev packages install their .pc
