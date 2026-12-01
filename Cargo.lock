@@ -494,35 +494,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gstreamer-player"
-version = "0.20.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec5e04059f117b82ca64c40901610ca9ac1734383437c9fb69afba26c9ebf5a3"
-dependencies = [
- "bitflags",
- "glib 0.17.10",
- "gstreamer",
- "gstreamer-player-sys",
- "gstreamer-video",
- "libc",
- "once_cell",
-]
-
-[[package]]
-name = "gstreamer-player-sys"
-version = "0.20.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "15321aaaf3bb247b4af3e09456a62dc17f030515d6328377a34081d9ed5803c0"
-dependencies = [
- "glib-sys 0.17.10",
- "gobject-sys 0.17.10",
- "gstreamer-sys",
- "gstreamer-video-sys",
- "libc",
- "system-deps 6.2.2",
-]
-
-[[package]]
 name = "gstreamer-sys"
 version = "0.20.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -530,37 +501,6 @@ checksum = "e56fe047adef7d47dbafa8bc1340fddb53c325e16574763063702fc94b5786d2"
 dependencies = [
  "glib-sys 0.17.10",
  "gobject-sys 0.17.10",
- "libc",
- "system-deps 6.2.2",
-]
-
-[[package]]
-name = "gstreamer-video"
-version = "0.20.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b69a9554795d3791b8467a30b35ed40ef279aa41c857e6f414ffd6a182a20225"
-dependencies = [
- "bitflags",
- "cfg-if",
- "futures-channel",
- "glib 0.17.10",
- "gstreamer",
- "gstreamer-base",
- "gstreamer-video-sys",
- "libc",
- "once_cell",
-]
-
-[[package]]
-name = "gstreamer-video-sys"
-version = "0.20.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "66ddb6112d438aac0004d2db6053a572f92b1c5e0e9d6ff6c71d9245f7f73e46"
-dependencies = [
- "glib-sys 0.17.10",
- "gobject-sys 0.17.10",
- "gstreamer-base-sys",
- "gstreamer-sys",
  "libc",
  "system-deps 6.2.2",
 ]
@@ -682,7 +622,6 @@ dependencies = [
  "gstreamer",
  "gstreamer-audio",
  "gstreamer-base",
- "gstreamer-player",
  "gtk",
  "rand",
 ]
