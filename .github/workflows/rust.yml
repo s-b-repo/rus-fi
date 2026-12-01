@@ -24,11 +24,17 @@ jobs:
     - name: Install system dependencies
       run: |
         sudo apt-get update -qq || true
+        # One apt-get call per group: a name apt cannot resolve makes it refuse
+        # the whole request, and a single || true would then leave *none* of the
+        # dependencies installed. (libglib2.0-dev provides glib, gobject and gio;
+        # there is no libgobject2.0-dev or libgio2.0-dev.)
         sudo apt-get install -y -qq \
-          pkg-config build-essential \
-          libglib2.0-dev libgobject2.0-dev libgio2.0-dev \
-          libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
-          libgtk-3-dev libxdo-dev \
+          pkg-config build-essential libglib2.0-dev || true
+        sudo apt-get install -y -qq \
+          libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev || true
+        sudo apt-get install -y -qq \
+          libgtk-3-dev libxdo-dev || true
+        sudo apt-get install -y -qq \
           libasound2-dev libssl-dev || true
     - name: Build
       run: cargo build --verbose
