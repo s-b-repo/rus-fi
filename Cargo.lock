@@ -209,7 +209,7 @@ dependencies = [
  "cairo-rs",
  "gdk-pixbuf",
  "gdk-sys",
- "gio",
+ "gio 0.14.8",
  "glib 0.14.8",
  "libc",
  "pango",
@@ -222,7 +222,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "534192cb8f01daeb8fab2c8d4baa8f9aae5b7a39130525779f5c2608e235b10f"
 dependencies = [
  "gdk-pixbuf-sys",
- "gio",
+ "gio 0.14.8",
  "glib 0.14.8",
  "libc",
 ]
@@ -283,6 +283,23 @@ dependencies = [
  "libc",
  "once_cell",
  "thiserror 1.0.69",
+]
+
+[[package]]
+name = "gio"
+version = "0.22.11"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "536990682bab3b8bf68a78d298ccae69702a114290b096edf2bec6eb2e4013b3"
+dependencies = [
+ "futures-channel",
+ "futures-core",
+ "futures-io",
+ "futures-util",
+ "gio-sys 0.22.11",
+ "glib 0.22.11",
+ "libc",
+ "pin-project-lite",
+ "smallvec",
 ]
 
 [[package]]
@@ -639,7 +656,7 @@ dependencies = [
  "futures-channel",
  "gdk",
  "gdk-pixbuf",
- "gio",
+ "gio 0.14.8",
  "glib 0.14.8",
  "gtk-sys",
  "gtk3-macros",
@@ -754,9 +771,9 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "lofi_suicidalteddy"
-version = "0.1.0"
+version = "0.1.2"
 dependencies = [
- "gio",
+ "gio 0.22.11",
  "glib 0.14.8",
  "gstreamer 0.25.4",
  "gstreamer-audio",
