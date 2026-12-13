@@ -553,7 +553,7 @@ dependencies = [
  "glib 0.17.10",
  "gstreamer 0.20.7",
  "gstreamer-audio-sys",
- "gstreamer-base",
+ "gstreamer-base 0.20.7",
  "libc",
  "once_cell",
 ]
@@ -566,7 +566,7 @@ checksum = "9d4001b779e4707b32acd6ec0960e327b926369c1a34f7c41d477ac42b2670e8"
 dependencies = [
  "glib-sys 0.17.10",
  "gobject-sys 0.17.10",
- "gstreamer-base-sys",
+ "gstreamer-base-sys 0.20.0",
  "gstreamer-sys 0.20.0",
  "libc",
  "system-deps 6.2.2",
@@ -583,9 +583,23 @@ dependencies = [
  "cfg-if",
  "glib 0.17.10",
  "gstreamer 0.20.7",
- "gstreamer-base-sys",
+ "gstreamer-base-sys 0.20.0",
  "libc",
  "once_cell",
+]
+
+[[package]]
+name = "gstreamer-base"
+version = "0.25.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "17cbd8f59586a369c40d4b0d2f3a61cf9e9287b3cf5503cdcd8e7c5faa99265e"
+dependencies = [
+ "atomic_refcell",
+ "cfg-if",
+ "glib 0.22.11",
+ "gstreamer 0.25.4",
+ "gstreamer-base-sys 0.25.4",
+ "libc",
 ]
 
 [[package]]
@@ -599,6 +613,19 @@ dependencies = [
  "gstreamer-sys 0.20.0",
  "libc",
  "system-deps 6.2.2",
+]
+
+[[package]]
+name = "gstreamer-base-sys"
+version = "0.25.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3b05f77bfd76b5afee6b29c27dae19eaf5018b5cf8d0d17520f3de44c6385c32"
+dependencies = [
+ "glib-sys 0.22.11",
+ "gobject-sys 0.22.9",
+ "gstreamer-sys 0.25.4",
+ "libc",
+ "system-deps 9.0.1",
 ]
 
 [[package]]
@@ -754,13 +781,13 @@ checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
 
 [[package]]
 name = "lofi_suicidalteddy"
-version = "0.1.0"
+version = "0.1.2"
 dependencies = [
  "gio",
  "glib 0.14.8",
  "gstreamer 0.25.4",
  "gstreamer-audio",
- "gstreamer-base",
+ "gstreamer-base 0.25.4",
  "gtk",
  "rand",
 ]
