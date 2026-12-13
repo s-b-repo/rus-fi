@@ -10,5 +10,10 @@ gio = "0.14"
 gstreamer = "0.20"
 gstreamer-base = "0.20"
 gstreamer-audio = "0.20"
-gstreamer-player = "0.20"
+# gstreamer-player is not imported anywhere in this crate, and the -pc file the
+# crate's build script asks for (gstreamer-player-1.0) is not shipped by any
+# package on the Ubuntu runner - the patched set covers gstreamer, base, audio,
+# video, pbutils and gl, but not player. An unused dependency that cannot bind
+# is a permanent build failure, so it is dropped.
+# gstreamer-player = "0.20"
 rand = "0.8"
