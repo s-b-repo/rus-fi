@@ -9,7 +9,7 @@ glib = "0.14"
 gio = "0.22"
 gstreamer = "0.25"
 gstreamer-base = "0.25"
-gstreamer-audio = "0.25"
+gstreamer-audio = "0.20"
 # gstreamer-player is not imported anywhere in this crate, and the -pc file the
 # crate's build script asks for (gstreamer-player-1.0) is not shipped by any
 # package on the Ubuntu runner - the patched set covers gstreamer, base, audio,
