@@ -16,4 +16,4 @@ gstreamer-audio = "0.20"
 # video, pbutils and gl, but not player. An unused dependency that cannot bind
 # is a permanent build failure, so it is dropped.
 # gstreamer-player = "0.20"
-rand = "0.8"
+rand = "0.10"
