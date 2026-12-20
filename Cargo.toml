@@ -5,7 +5,7 @@ edition = "2021"
 
 [dependencies]
 gtk = "0.19"
-glib = "0.14"
+glib = "0.22"
 gio = "0.22"
 gstreamer = "0.25"
 gstreamer-base = "0.25"
